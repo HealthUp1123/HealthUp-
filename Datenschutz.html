@@ -5,29 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HealthUp+ · Seite umgezogen</title>
   <meta name="robots" content="noindex">
-  <link rel="canonical" href="datenschutzerklaerung.html">
+  <link rel="canonical" href="index.html#datenschutz">
   <script>
-    // Alte Sprungmarken auf die neuen Seiten abbilden, zum Beispiel #datenschutz aus der App.
+    // Diese Adresse leitet auf den passenden Abschnitt der neuen Startseite weiter.
+    // Alte Sprungmarken dieser Seite werden auf die neuen Abschnittsnamen abgebildet.
     (function () {
-      var map = {"datenschutz": "datenschutzerklaerung.html"};
+      var map = {"verantwortlicher": "index.html#ds-verantwortlicher", "website": "index.html#ds-website", "ueberblick": "index.html#ds-ueberblick", "health": "index.html#ds-health", "lokal": "index.html#ds-geraet", "ernaehrung": "index.html#ds-ernaehrung", "github": "index.html#ds-ernaehrung", "vorschlaege": "index.html#ds-ernaehrung", "ki-foto": "index.html#ds-ki-foto", "ki-drittland": "index.html#ds-ki-drittland", "ki-bilder": "index.html#ki-bilder", "liga": "index.html#ds-liga", "moderation": "index.html#ds-moderation", "apple": "index.html#ds-apple", "icloud-tagebuch": "index.html#ds-tagebuch", "empfaenger": "index.html#ds-empfaenger", "fristen": "index.html#ds-fristen", "rechte": "index.html#ds-rechte", "alter": "index.html#ds-alter", "medizin": "index.html#ds-medizin", "aenderungen": "index.html#ds-aenderungen"};
       var h = (window.location.hash || "").replace("#", "").toLowerCase();
-      var to = map[h] || "datenschutzerklaerung.html";
+      try { h = decodeURIComponent(h); } catch (e) {}
+      var to = Object.prototype.hasOwnProperty.call(map, h) ? map[h] : "index.html#datenschutz";
       window.location.replace(to);
     })();
   </script>
-  <meta http-equiv="refresh" content="0; url=datenschutzerklaerung.html">
+  <meta http-equiv="refresh" content="0; url=index.html#datenschutz">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main id="inhalt" class="wrap page">
     <div class="prose">
       <h1>Diese Seite ist umgezogen</h1>
-      <p>Die Datenschutzerklärung findest du jetzt hier: <a href="datenschutzerklaerung.html">Datenschutzerklärung</a>.</p>
+      <p>Die Datenschutzerklärung ist jetzt Teil der Startseite: <a href="index.html#datenschutz">Datenschutzerklärung</a>.</p>
       <ul>
         <li><a href="index.html">Startseite</a></li>
-        <li><a href="datenschutzerklaerung.html">Datenschutzerklärung</a></li>
-        <li><a href="support.html">Support</a></li>
-        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="index.html#datenschutz">Datenschutzerklärung</a></li>
+        <li><a href="index.html#support">Support</a></li>
+        <li><a href="index.html#impressum">Impressum</a></li>
       </ul>
     </div>
   </main>

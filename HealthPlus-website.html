@@ -7,11 +7,13 @@
   <meta name="robots" content="noindex">
   <link rel="canonical" href="index.html">
   <script>
-    // Alte Sprungmarken auf die neuen Seiten abbilden, zum Beispiel #datenschutz aus der App.
+    // Diese Adresse leitet auf den passenden Abschnitt der neuen Startseite weiter.
+    // Alte Sprungmarken dieser Seite werden auf die neuen Abschnittsnamen abgebildet.
     (function () {
-      var map = {"datenschutz": "datenschutzerklaerung.html", "privacy": "datenschutzerklaerung.html", "support": "support.html", "impressum": "impressum.html", "liga": "community-regeln.html"};
+      var map = {"datenschutz": "index.html#datenschutz", "privacy": "index.html#datenschutz", "support": "index.html#support", "impressum": "index.html#impressum", "liga": "index.html#liga-regeln"};
       var h = (window.location.hash || "").replace("#", "").toLowerCase();
-      var to = map[h] || "index.html";
+      try { h = decodeURIComponent(h); } catch (e) {}
+      var to = Object.prototype.hasOwnProperty.call(map, h) ? map[h] : "index.html";
       window.location.replace(to);
     })();
   </script>
@@ -25,9 +27,10 @@
       <p>Du wirst gleich weitergeleitet. Falls nicht, wähle hier die passende Seite:</p>
       <ul>
         <li><a href="index.html">Startseite</a></li>
-        <li><a href="datenschutzerklaerung.html">Datenschutzerklärung</a></li>
-        <li><a href="support.html">Support</a></li>
-        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="index.html#datenschutz">Datenschutzerklärung</a></li>
+        <li><a href="index.html#liga-regeln">Liga- und Community-Regeln</a></li>
+        <li><a href="index.html#support">Support</a></li>
+        <li><a href="index.html#impressum">Impressum</a></li>
       </ul>
     </div>
   </main>

@@ -3,122 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support · HealthUp+</title>
-  <meta name="description" content="Hilfe zu HealthUp+: Kontakt, häufige Fragen zu Apple Health, Liga, Ernährung, KI-Foto und Konto.">
-  <meta name="theme-color" content="#071433">
-  <link rel="icon" href="images/app-icon.png">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <title>HealthUp+ · Seite umgezogen</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="index.html#support">
+  <script>
+    // Diese Adresse leitet auf den passenden Abschnitt der neuen Startseite weiter.
+    // Alte Sprungmarken dieser Seite werden auf die neuen Abschnittsnamen abgebildet.
+    (function () {
+      var map = {"kontakt": "index.html#support-kontakt", "health": "index.html#support-health", "liga": "index.html#support-liga", "ernaehrung": "index.html#support-ernaehrung", "konto": "index.html#support-konto", "english": "index.html#en-support"};
+      var h = (window.location.hash || "").replace("#", "").toLowerCase();
+      try { h = decodeURIComponent(h); } catch (e) {}
+      var to = Object.prototype.hasOwnProperty.call(map, h) ? map[h] : "index.html#support";
+      window.location.replace(to);
+    })();
+  </script>
+  <meta http-equiv="refresh" content="0; url=index.html#support">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="index.html"><img src="images/app-icon.png" alt="" width="34" height="34">HealthUp+</a>
-      <details class="lang-menu">
-        <summary aria-label="Sprache wählen"><span aria-hidden="true">🌐</span> Deutsch</summary>
-        <ul>
-            <li><a href="index.html" lang="de" hreflang="de" aria-current="true">Deutsch</a></li>
-            <li><a href="en/index.html" lang="en" hreflang="en">English</a></li>
-            <li><a href="fr/index.html" lang="fr" hreflang="fr">Français</a></li>
-            <li><a href="pt-br/index.html" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
-            <li><a href="tr/index.html" lang="tr" hreflang="tr">Türkçe</a></li>
-            <li><a href="ja/index.html" lang="ja" hreflang="ja">日本語</a></li>
-            <li><a href="ko/index.html" lang="ko" hreflang="ko">한국어</a></li>
-            <li><a href="zh-hans/index.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
-            <li><a href="zh-hant/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
-        </ul>
-      </details>
-      <nav class="links" aria-label="Hauptmenü">
-        <a href="index.html">Start</a>
-        <a href="datenschutzerklaerung.html">Datenschutz</a>
-        <a href="community-regeln.html">Liga und Regeln</a>
-        <a href="methodik.html">Methodik</a>
-        <a href="ki-transparenz.html">KI-Transparenz</a>
-        <a href="support.html" aria-current="page">Support</a>
-      </nav>
-    </div>
-  </header>
-  <main id="inhalt">
-    <div class="wrap page">
-      <article class="prose">
-        <p class="kicker">Hilfe</p>
-        <h1>Support</h1>
-        <p class="stand">Stand: 3. November 2026 · App-Version 0.1.5</p>
-
-        <h2 id="kontakt">Kontakt</h2>
-        <p>Schreib uns bei Fragen, Fehlern oder Ideen:</p>
-        <p class="mail"><a href="mailto:healthplus.support.feedback@gmail.com">healthplus.support.feedback@gmail.com</a></p>
-        <p>Bitte nenne kurz dein iPhone-Modell, die iOS-Version und die App-Version (zu finden unter Profil). Wir antworten in der Regel innerhalb weniger Tage. HealthUp+ wird von einer Privatperson entwickelt.</p>
-        <div class="note warn"><p><strong>Kein Notfalldienst.</strong> Bei gesundheitlichen Beschwerden wende dich an eine Ärztin oder einen Arzt, im Notfall an die 112.</p></div>
-
-        <h2 id="health">Apple Health</h2>
-        <h3>Die App zeigt keine Werte.</h3>
-        <p>Öffne die iOS-Einstellungen, Datenschutz und Sicherheit, Health, HealthUp+, und erlaube das Lesen der Daten. Für Erholung und Schlaf brauchst du in der Regel eine Apple Watch, die nachts getragen wird. Schlafdaten und Schlafphasen kommen direkt aus Apple Health. HealthUp+ hat kein eigenes Schlafmodell und schätzt oder schreibt keine eigenen Schlafphasen. Nach dem Einrichten braucht die App einige Tage, um deine persönlichen Normalwerte zu lernen.</p>
-        <h3>Warum schreibt HealthUp+ in Apple Health?</h3>
-        <p>Nur wenn du es erlaubst: Nährwerte und Wasser aus deinem Tagebuch, Achtsamkeitsminuten und auf der Watch Trainings. Details stehen im <a href="datenschutzerklaerung.html#health">Datenschutz</a>.</p>
-
-        <h2 id="liga">Liga</h2>
-        <h3>Wie trete ich einer Runde bei?</h3>
-        <p>Melde dich mit Apple an, dann gib unter Liga den sechsstelligen Freundescode deines Freundes ein oder melde dich vor dem Start am Montag für die offene Arena an.</p>
-        <h3>Wie werden Punkte vergeben?</h3>
-        <p>In Freunde-Runden höchstens 100 Punkte pro Tag aus Check-in, Schritten, Training und, wenn ihr es beim Start festlegt, Schlaf. In der Arena ab Woche 47 höchstens 50 Punkte pro Tag, nur aus Check-in und Schritten. Alle Regeln stehen unter <a href="community-regeln.html">Liga und Community-Regeln</a>.</p>
-        <h3>Jemand verhält sich unangemessen.</h3>
-        <p>Tippe in der Rangliste neben der Person auf „…“ und wähle „Melden“. Du kannst die Person auch nur für dich ausblenden.</p>
-        <h3>Mein Konto wurde gesperrt.</h3>
-        <p>Schreib uns eine E-Mail mit deinem Anzeigenamen und kurz, warum du die Sperre für falsch hältst. Ein Mensch prüft deinen Einspruch.</p>
-
-        <h2 id="ernaehrung">Ernährung</h2>
-        <h3>Ein Barcode wird nicht gefunden.</h3>
-        <p>Dann ist das Produkt noch nicht in Open Food Facts oder unserer Lebensmitteldatenbank. Du kannst es selbst anlegen und freiwillig für alle vorschlagen.</p>
-        <h3>Wie nutze ich das KI-Foto?</h3>
-        <p>Lege bei OpenAI, xAI, Google Gemini oder Anthropic ein eigenes Konto mit API-Schlüssel an und trage den Schlüssel in der App ein. Vor dem ersten Foto an einen Anbieter fragt dich die App, ob du einverstanden bist. Das Foto geht dann direkt von deinem iPhone an diesen Anbieter. Mehr dazu unter <a href="ki-transparenz.html#ki-foto">KI-Transparenz</a>.</p>
-        <h3>Bleibt mein Ernährungstagebuch, wenn ich die App neu installiere?</h3>
-        <p>Ja, wenn du in iCloud angemeldet bist und „Ernährung in iCloud sichern“ im Profil an ist (Voreinstellung). Dann liegt eine Kopie von Mahlzeiten, Wasser, Zielen und Serie in deiner privaten iCloud, auf die nur du Zugriff hast. Nach einer Neuinstallation kommen die Daten nach Sekunden bis Minuten zurück. Gewicht, Größe, Alter und Geschlecht liest die App wieder aus Apple Health und deinem Profil. Mehr dazu im <a href="datenschutzerklaerung.html#icloud-tagebuch">Datenschutz</a>.</p>
-
-        <h2 id="konto">Konto und Daten</h2>
-        <h3>Wie lösche ich mein Konto?</h3>
-        <p>In der App unter Profil, „Account verwalten“, „Account & Daten löschen“. Ohne Konto löschst du deine Daten unter „Alle Daten auf diesem Gerät löschen“. Was dabei gelöscht wird, steht im <a href="datenschutzerklaerung.html#fristen">Datenschutz</a>.</p>
-        <h3>Wie exportiere ich meine Daten?</h3>
-        <p>Unter Profil, „Berichte & Datenexport“ als JSON, CSV oder als PDF-Bericht der letzten 30 Tage.</p>
-
-        <section lang="en" aria-labelledby="english">
-          <h2 id="english">In English</h2>
-          <p>Questions, bugs or ideas: write to <a href="mailto:healthplus.support.feedback@gmail.com">healthplus.support.feedback@gmail.com</a>, with your iPhone model, iOS version and app version (shown in Profile). We usually reply within a few days. HealthUp+ is not an emergency service: for health complaints see a doctor, in an emergency call 112.</p>
-          <ul>
-            <li><strong>No values shown:</strong> open iOS Settings, Privacy &amp; Security, Health, HealthUp+, and allow reading. Recovery and sleep usually need an Apple Watch worn at night.</li>
-            <li><strong>Delete your account:</strong> Profile, “Manage Account”, “Delete account &amp; data”. Without an account: “Delete all data on this device”.</li>
-            <li><strong>Export your data:</strong> Profile, “Reports &amp; Data Export” (JSON, CSV or a PDF report of the last 30 days).</li>
-            <li><strong>Report someone in the league:</strong> in the leaderboard tap “…” next to the person and choose “Report”.</li>
-          </ul>
-          <p>The legal texts are available in German; the German version applies.</p>
-        </section>
-
-        <h2>Weitere Seiten</h2>
-        <ul>
-          <li><a href="datenschutzerklaerung.html">Datenschutzerklärung</a></li>
-          <li><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></li>
-          <li><a href="methodik.html">Methodik: so rechnet HealthUp+</a></li>
-          <li><a href="impressum.html">Impressum</a></li>
-        </ul>
-      </article>
+  <main id="inhalt" class="wrap page">
+    <div class="prose">
+      <h1>Diese Seite ist umgezogen</h1>
+      <p>Der Support ist jetzt Teil der Startseite: <a href="index.html#support">Support</a>.</p>
+      <ul>
+        <li><a href="index.html">Startseite</a></li>
+        <li><a href="index.html#datenschutz">Datenschutzerklärung</a></li>
+        <li><a href="index.html#support">Support</a></li>
+        <li><a href="index.html#impressum">Impressum</a></li>
+      </ul>
     </div>
   </main>
-  <footer class="site">
-    <div class="wrap">
-    <nav aria-label="Rechtliches und Hilfe">
-      <a href="index.html">Start</a> 
-      <a href="datenschutzerklaerung.html">Datenschutz</a> 
-      <a href="impressum.html">Impressum</a> 
-      <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a> 
-      <a href="community-regeln.html">Liga und Community-Regeln</a> 
-      <a href="methodik.html">Methodik</a> 
-      <a href="ki-transparenz.html">KI-Transparenz</a> 
-      <a href="quellen-lizenzen.html">Quellen und Lizenzen</a> 
-      <a href="support.html" aria-current="page">Support</a>
-    </nav>
-    <p>© 2026 Ahmet Uprak · HealthUp+ für iPhone und Apple Watch · App-Version 0.1.5</p>
-    </div>
-  </footer>
 </body>
 </html>
